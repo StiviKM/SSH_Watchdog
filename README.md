@@ -4,11 +4,11 @@ A lightweight Python-based SSH monitoring tool that watches for unauthorized SSH
 
 ## Features
 
-- 🔍 **Real-time monitoring** of SSH authentication logs via journalctl
-- 📧 **Email notifications** for unauthorized login attempts
-- 🛡️ **IP whitelisting** to ignore known devices
-- 🚫 **Duplicate prevention** - alerts only once per IP address
-- ⚡ **Lightweight** - minimal resource usage
+- **Real-time monitoring** of SSH authentication logs via journalctl
+- **Email notifications** for unauthorized login attempts
+- **IP whitelisting** to ignore known devices
+- **Duplicate prevention** - alerts only once per IP address
+- **Lightweight** - minimal resource usage
 
 ## How It Works
 
