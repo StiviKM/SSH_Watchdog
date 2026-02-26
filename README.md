@@ -30,7 +30,7 @@ SSH WatchDog continuously monitors SSH authentication logs and:
 
 1. Clone or download the script:
    ```bash
-   wget https://raw.githubusercontent.com/StiviKM/SSH_Watchdog/main/SSH_Watchdog.py
+   git clone git@github.com:StiviKM/SSH_Watchdog.git
    chmod +x SSH_Watchdog.py
    ```
 
